@@ -11,6 +11,6 @@
 * 選択肢を選ぶのはプレイヤーじゃない！！主人公だ！！！！
 * バカゲー
   
-## ___MAIN_MENU___
+## ___MENU___
 1. [リポジトリ構造メモ]()
 2. [ScrapBox](https://scrapbox.io/Friends-Love-Simulation/)
